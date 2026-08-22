@@ -14,7 +14,7 @@
 
 也许你需要：
 
-- [「AI大模型应用宝藏资料库」​](https://pan.quark.cn/s/2d8ab5c2849f%E2%80%8B)
+- [「AI大模型应用宝藏资料库」​](https://pan.quark.cn/s/2d8ab5c2849f)
 
 - 公益机场： --> [自用分享，不定期更新...](https://github.com/usun/jichang-personal)
 
