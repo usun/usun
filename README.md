@@ -1,18 +1,24 @@
 # 我是加贝哥/usun 👋
-您好啊，我是加贝哥。前G厂程序员/架构/产研经理，AI 进化派，一线 OPC 实践者。 持续分享编程、职场、AI、副业/创业干货~
 
-「一人公司(OPC)成长知识库」分享我的一人公司成长心得，创/副业项目经验，自媒体/IP运营知识和干货。伙伴儿们可以免费订阅。欢迎！
-链接地址：一人公司(OPC)成长知识库
-如链接打不开，可以微信扫码：      
-[图片]
-一人公司(创副业)资料库：
-链接：https://pan.quark.cn/s/0eefb315bd7d
 
-「AI大模型应用宝藏资料」​
-链接：https://pan.quark.cn/s/2d8ab5c2849f​
-​
-公益机场：https://github.com/usun/jichang-personal <-- 自用分享，不定期更新...​
-Github：https://github.com/usun <-- 开源一些工具和能力
+
+您好啊，我是加贝哥。前G厂程序员/架构/产研经理，AI 进化派，一线 OPC 实践者。 
+
+- 👨‍💻 关于加贝哥：[加贝哥OPC](https://icnrk0ob4025.feishu.cn/wiki/CSG6wOTcIiWRG4kAm9dcQm8Hnqg)
+- 🏡 OPC成长知识库：[知识库社群——「**加贝哥·OPC成长陪伴群**」](https://ima.qq.com/wiki/?shareId=c5260c0fb4f2a55d6e42bed87601a052a25e0445b3743395d3c54f82bd8190c3)
+- 🤖 AI 知识库：[开源AI知识库（伙伴们，点赞！谢谢）](https://icnrk0ob4025.feishu.cn/wiki/O7Q9w702VisaMJknunGcVYtqnMf)
+- 👭 运营产品： [元力AI](https://ai.yuanlink.com/) 
+- ⭐️ 干货分享： [公众号「猿in」](assets/wetchat_ss_yuanin.png) | [公众号 「加贝哥AI进化派」](assets/wetchat_ss_ai.png) | [抖音](https://www.douyin.com/user/MS4wLjABAAAAF8dnPOVH7NArJH2q21znKpCkV2x6O3CIjEALz0mBbeSJo6FS7WTjhgCfnJZecB5C?from_tab_name=main) | [小红书](https://www.xiaohongshu.com/user/profile/6036f4330000000001007520) | [知乎](https://www.zhihu.com/people/jiabeis) | [即刻](https://web.okjike.com/u/5026188a-8303-4375-a220-0062f14c2871)
+
+
+
+也许你需要：
+
+- [「AI大模型应用宝藏资料库」​](https://pan.quark.cn/s/2d8ab5c2849f%E2%80%8B)
+
+- 公益机场： --> [自用分享，不定期更新...](https://github.com/usun/jichang-personal)
+
+- [「一人公司(创副业)资料库」](https://pan.quark.cn/s/0eefb315bd7d)
 
 <!--
 ![示例](assets/wetchat_ss_yuanin.png)
