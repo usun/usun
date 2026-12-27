@@ -7,8 +7,8 @@
 - 👨‍💻 关于加贝哥：[加贝哥OPC](https://icnrk0ob4025.feishu.cn/wiki/CSG6wOTcIiWRG4kAm9dcQm8Hnqg)
 - 🏡 OPC成长知识库：[知识库社群——「**加贝哥·OPC成长陪伴群**」](https://ima.qq.com/wiki/?shareId=c5260c0fb4f2a55d6e42bed87601a052a25e0445b3743395d3c54f82bd8190c3)
 - 🤖 AI 知识库：[开源AI知识库（伙伴们，点赞！谢谢）](https://icnrk0ob4025.feishu.cn/wiki/O7Q9w702VisaMJknunGcVYtqnMf)
-- 👭 运营产品： [元力AI](https://ai.yuanlink.com/) 
-- ⭐️ 干货分享： [公众号「猿in」](assets/wetchat_ss_yuanin.png) | [公众号 「加贝哥AI进化派」](assets/wetchat_ss_ai.png) | [抖音](https://www.douyin.com/user/MS4wLjABAAAAF8dnPOVH7NArJH2q21znKpCkV2x6O3CIjEALz0mBbeSJo6FS7WTjhgCfnJZecB5C?from_tab_name=main) | [小红书](https://www.xiaohongshu.com/user/profile/6036f4330000000001007520) | [知乎](https://www.zhihu.com/people/jiabeis) | [即刻](https://web.okjike.com/u/5026188a-8303-4375-a220-0062f14c2871)
+- 👭 AI API服务： [元力AI](https://ai.yuanlink.com/) 
+- ⭐️ 干货分享： [公众号「猿in」](assets/wetchat_ss_yuanin.png) | [公众号 「加贝AI进化派」](assets/wetchat_ss_ai.png) | [抖音](https://www.douyin.com/user/MS4wLjABAAAAF8dnPOVH7NArJH2q21znKpCkV2x6O3CIjEALz0mBbeSJo6FS7WTjhgCfnJZecB5C?from_tab_name=main) | [小红书](https://www.xiaohongshu.com/user/profile/6036f4330000000001007520) | [知乎](https://www.zhihu.com/people/jiabeis) | [即刻](https://web.okjike.com/u/5026188a-8303-4375-a220-0062f14c2871)
 
 
 
